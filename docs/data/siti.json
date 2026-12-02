@@ -1,34 +1,34 @@
 {
- "last_run": "2026-12-02T07:44:40+00:00",
- "seconds": 178.3,
- "raw": 9626,
- "alerts": 26,
- "sent": 20,
+ "last_run": "2026-12-02T10:13:43+00:00",
+ "seconds": 156.1,
+ "raw": 9168,
+ "alerts": 25,
+ "sent": 16,
  "sources": {
   "vinted.it": {
    "ok": true,
    "note": "",
-   "at": "2026-12-02T07:45:23+00:00"
+   "at": "2026-12-02T10:14:27+00:00"
   },
   "wallapop": {
    "ok": true,
    "note": "",
-   "at": "2026-12-02T07:45:27+00:00"
+   "at": "2026-12-02T10:14:30+00:00"
   },
   "ebay": {
    "ok": true,
    "note": "",
-   "at": "2026-12-02T07:45:04+00:00"
+   "at": "2026-12-02T10:14:08+00:00"
   },
   "subito.it": {
    "ok": false,
    "note": "HTTPError: 403 Client Error: Forbidden for url: https://www.subito.it/annunci-italia/vendita/usato/?q=pokemon+illustrazione+rara&order=datedesc",
-   "at": "2026-12-02T07:45:04+00:00"
+   "at": "2026-12-02T10:14:08+00:00"
   },
   "cardtrader": {
    "ok": true,
-   "note": "40 espansioni su 78, 25760 offerte guardate",
-   "at": "2026-12-02T07:46:31+00:00"
+   "note": "40 espansioni su 78, 50145 offerte guardate",
+   "at": "2026-12-02T10:15:20+00:00"
   }
  }
 }
