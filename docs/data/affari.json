@@ -1,5 +1,728 @@
 [
  {
+  "id": "ebay:377699702522",
+  "title": "Guzzlord GX 063a/111 - Pokemon TCG Alternate Art Promos - Holo - Promo - NM",
+  "url": "https://www.ebay.it/itm/377699702522?_skw=pokemon+%28illustration+rare%2Cspecial+illustration+rare%2Calt+art%2Calternate+art%29&hash=item57f0a816fa:g:yf0AAeSwBlBrEV7v",
+  "image": "https://i.ebayimg.com/images/g/yf0AAeSwBlBrEV7v/s-l225.jpg",
+  "source": "ebay.it",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "CA",
+  "price": 23.72,
+  "ship": 26.56,
+  "ship_est": false,
+  "total": 50.28,
+  "old_total": null,
+  "level": "buono",
+  "group": "solo|ebay:377699702522",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 799,
+  "pokemon": "Guzzlord",
+  "ref": "[JP] アーゴヨン&アクジキングGX · オルタージェネシス #102 · Alternate art",
+  "ref_kind": "cardex",
+  "good": 51.92,
+  "super": 37.09,
+  "trend": 74.17,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:920213701499",
+  "title": "Pokemon TCG Premium Deck Set Espeon & Umbreon Giapponese No Carte Promo SAR (Età",
+  "url": "https://www.ebay.it/itm/920213701499?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=itemd64102c37b:g:v70AAeSwOHdrEV11",
+  "image": "https://i.ebayimg.com/images/g/v70AAeSwOHdrEV11/s-l225.jpg",
+  "source": "ebay.it",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "JP",
+  "price": 55.15,
+  "ship": 0.0,
+  "ship_est": false,
+  "total": 55.15,
+  "old_total": null,
+  "level": "super",
+  "group": "solo|ebay:920213701499",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 196,
+  "pokemon": "Espeon",
+  "ref": "[EN] Espeon ex · Prismatic Evolutions #155 · SIR / SAR",
+  "ref_kind": "cardex",
+  "good": 134.23,
+  "super": 95.88,
+  "trend": 191.76,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:920213700943",
+  "title": "Lotto Carte Pokemon 30° Anniversario 130Card Holo Giapponese Mew Lugia AR (Età",
+  "url": "https://www.ebay.it/itm/920213700943?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=itemd64102c14f:g:oqEAAeSwFMtrEV1e",
+  "image": "https://i.ebayimg.com/images/g/oqEAAeSwFMtrEV1e/s-l225.jpg",
+  "source": "ebay.it",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "JP",
+  "price": 56.27,
+  "ship": 0.0,
+  "ship_est": false,
+  "total": 56.27,
+  "old_total": null,
+  "level": "super",
+  "group": "solo|ebay:920213700943",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [
+   "Mew",
+   "Lugia"
+  ],
+  "detail": [
+   "Pokémon mancanti citati: 2 (soglia somma 326,30 €)",
+   "130 carte → 0,43 € a carta"
+  ],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:920213696779",
+  "title": "Lotto Carte Pokemon 30° Anniversario Pikachu Ologramma 118 Carte + 2 SAR Giapponesi (A",
+  "url": "https://www.ebay.it/itm/920213696779?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=itemd64102b10b:g:m4cAAeSwfoprEVzQ",
+  "image": "https://i.ebayimg.com/images/g/m4cAAeSwfoprEVzQ/s-l225.jpg",
+  "source": "ebay.it",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "JP",
+  "price": 151.31,
+  "ship": 0.0,
+  "ship_est": false,
+  "total": 151.31,
+  "old_total": null,
+  "level": "buono",
+  "group": "solo|ebay:920213696779",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [
+   "Pikachu"
+  ],
+  "detail": [
+   "Pokémon mancanti citati: 1 (soglia somma 12,15 €)",
+   "118 carte → 1,28 € a carta"
+  ],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:920213692026",
+  "title": "Espeon ex 043/040 SAR Carta Pokemon Giapponese 30° Promo Anima Errore Mint (Età 14+",
+  "url": "https://www.ebay.it/itm/920213692026?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=itemd641029e7a:g:vngAAeSwrXtrEVxr",
+  "image": "https://i.ebayimg.com/images/g/vngAAeSwrXtrEVxr/s-l225.jpg",
+  "source": "ebay.it",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "JP",
+  "price": 105.8,
+  "ship": 0.0,
+  "ship_est": false,
+  "total": 105.8,
+  "old_total": null,
+  "level": "buono",
+  "group": "solo|ebay:920213692026",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 196,
+  "pokemon": "Espeon",
+  "ref": "[EN] Espeon ex · Prismatic Evolutions #155 · SIR / SAR",
+  "ref_kind": "cardex",
+  "good": 134.23,
+  "super": 95.88,
+  "trend": 191.76,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:920213914703",
+  "title": "Magby 068/066 Art Rare Ancient Roar Pokemon Japanese Holo Near Mint",
+  "url": "https://www.ebay.co.uk/itm/920213914703?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=itemd64106044f:g:M68AAeSwcNVrEW76",
+  "image": "https://i.ebayimg.com/images/g/M68AAeSwcNVrEW76/s-l225.jpg",
+  "source": "ebay.co.uk",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "GB",
+  "price": 7.66,
+  "ship": 2.5,
+  "ship_est": true,
+  "total": 10.16,
+  "old_total": null,
+  "level": "buono",
+  "group": "solo|ebay:920213914703",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 240,
+  "pokemon": "Magby",
+  "ref": "[EN] Magby · Paradox Rift #186 · IR / AR",
+  "ref_kind": "cardex",
+  "good": 10.49,
+  "super": 7.49,
+  "trend": 14.98,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:147712116422",
+  "title": "Pokemon Delta Reign 365 Card Bundle – 52 Reverse Holos, 15 Hits, Mega EX & IR",
+  "url": "https://www.ebay.co.uk/itm/147712116422?_skw=pokemon+%28lotto%2Clot%2Cbundle%2Cjoblot%29+%28alt+art%2Cir%2Csir%2Cillustration+rare%2Cart+rare%29&hash=item22645406c6:g:4~UAAeSwAIFrEWIQ",
+  "image": "https://i.ebayimg.com/images/g/4~UAAeSwAIFrEWIQ/s-l225.jpg",
+  "source": "ebay.co.uk",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "GB",
+  "price": 118.83,
+  "ship": 2.5,
+  "ship_est": true,
+  "total": 121.33,
+  "old_total": null,
+  "level": "super",
+  "group": "solo|ebay:147712116422",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [
+   "365 carte → 0,33 € a carta"
+  ],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:860200307516",
+  "title": "Pokemon TCG Magikarp 203/193 Paldea Evolved Illustration Rare Full Art Holo",
+  "url": "https://www.ebay.com/itm/860200307516?_skw=pokemon+%28illustration+rare%2Cspecial+illustration+rare%2Calt+art%2Calternate+art%29&hash=itemc847ef0b3c:g:GEkAAeSwj9drEWs9",
+  "image": "https://i.ebayimg.com/images/g/GEkAAeSwj9drEWs9/s-l225.jpg",
+  "source": "ebay.com",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "US",
+  "price": 84.64,
+  "ship": 2.5,
+  "ship_est": true,
+  "total": 87.14,
+  "old_total": null,
+  "level": "super",
+  "group": "solo|ebay:860200307516",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 129,
+  "pokemon": "Magikarp",
+  "ref": "[EN] Magikarp · Paldea Evolved #203 · IR / AR",
+  "ref_kind": "cardex",
+  "good": 122.79,
+  "super": 87.71,
+  "trend": 175.42,
+  "lang_note": "Carta riconosciuta: [EN] Magikarp · Paldea Evolved #203 · IR / AR. Per questa lingua non c'è un prezzo Cardmarket specifico: confronto con la carta più economica del cardex",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:366856750956",
+  "title": "IN STOCK Pokemon Card Japanese M5 Abyss Eye Morpeko ex SAR M5-115/081 Alt Art NM",
+  "url": "https://www.ebay.com/itm/366856750956?_skw=pokemon+%28illustration+rare%2Cspecial+illustration+rare%2Calt+art%2Calternate+art%29&hash=item556a5dc76c:g:yoQAAeSwUg1qD7Eo",
+  "image": "https://i.ebayimg.com/images/g/yoQAAeSwUg1qD7Eo/s-l225.jpg",
+  "source": "ebay.com",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "CN",
+  "price": 36.62,
+  "ship": 7.36,
+  "ship_est": false,
+  "total": 43.98,
+  "old_total": null,
+  "level": "super",
+  "group": "solo|ebay:366856750956",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [
+   "Morpeko"
+  ],
+  "detail": [
+   "Pokémon mancanti citati: 1 (soglia somma 1,03 €)",
+   "81 carte → 0,54 € a carta"
+  ],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:366856757482",
+  "title": "Gwynn SAR M5-117/081 M5 Abyss Eye Pokemon Card Japanese 2026 NM IN STOCK",
+  "url": "https://www.ebay.com/itm/366856757482?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item556a5de0ea:g:5e4AAeSwenFrEORP",
+  "image": "https://i.ebayimg.com/images/g/5e4AAeSwenFrEORP/s-l225.jpg",
+  "source": "ebay.com",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "CN",
+  "price": 20.36,
+  "ship": 7.36,
+  "ship_est": false,
+  "total": 27.72,
+  "old_total": null,
+  "level": "valutare",
+  "group": "solo|ebay:366856757482",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:366856718881",
+  "title": "IN STOCK Pokemon TCG Japanese M5 Abyss Eye Gladion's Showdown SAR M5-116/081 NM",
+  "url": "https://www.ebay.com/itm/366856718881?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item556a5d4a21:g:JhMAAeSwFbNqD7B0",
+  "image": "https://i.ebayimg.com/images/g/JhMAAeSwFbNqD7B0/s-l225.jpg",
+  "source": "ebay.com",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "CN",
+  "price": 12.78,
+  "ship": 7.36,
+  "ship_est": false,
+  "total": 20.14,
+  "old_total": null,
+  "level": "valutare",
+  "group": "solo|ebay:366856718881",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:287776617474",
+  "title": "Turtwig 110/M-P AR PROMO 30th Celebration Pokemon Card Game Japanese NM",
+  "url": "https://www.ebay.com/itm/287776617474?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item4300d2b402:g:rpAAAeSwgnRrEV0Y",
+  "image": "https://i.ebayimg.com/images/g/rpAAAeSwgnRrEV0Y/s-l225.jpg",
+  "source": "ebay.com",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "CN",
+  "price": 0.92,
+  "ship": 2.5,
+  "ship_est": true,
+  "total": 3.42,
+  "old_total": null,
+  "level": "super",
+  "group": "solo|ebay:287776617474",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 387,
+  "pokemon": "Turtwig",
+  "ref": "[EN] Turtwig · Crown Zenith Galarian Gallery #GG31 · Galarian Gallery",
+  "ref_kind": "cardex",
+  "good": 7.33,
+  "super": 5.24,
+  "trend": 10.47,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "ebay:900142697594",
+  "title": "Pokemon Mega Chandelure ex 115/084 SIR & 038/084 Pitch Black 2 Card Lot",
+  "url": "https://www.ebay.com/itm/900142697594?_skw=pokemon+%28lotto%2Clot%2Cbundle%2Cjoblot%29+%28alt+art%2Cir%2Csir%2Cillustration+rare%2Cart+rare%29&hash=itemd194af8c7a:g:LUYAAeSwj~JrEWuj",
+  "image": "https://i.ebayimg.com/images/g/LUYAAeSwj~JrEWuj/s-l225.jpg",
+  "source": "ebay.com",
+  "platform": "ebay",
+  "seller": "",
+  "seller_url": "",
+  "country": "US",
+  "price": 92.0,
+  "ship": 2.5,
+  "ship_est": true,
+  "total": 94.5,
+  "old_total": null,
+  "level": "buono",
+  "group": "solo|ebay:900142697594",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [
+   "Chandelure"
+  ],
+  "detail": [
+   "Pokémon mancanti citati: 1 (soglia somma 0,64 €)",
+   "84 carte → 1,12 € a carta"
+  ],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11070567035",
+  "title": "Growlithe (Illustration Rare Holo) Delta Reign 106/103 ITA [NM] - Pokémon TCG, brand: Pokémon, condizioni: Nuovo con cartellino, 6.00 €, 7.00 €",
+  "url": "https://www.vinted.it/items/11070567035-growlithe-illustration-rare-holo-delta-reign-106103-ita-nm-pokemon-tcg",
+  "image": "https://images1.vinted.net/t/04_01987_JvE5kSNPDEeSUQQ7gEHeBdrE/310x430/5ae129a8.webp?s=fe2ea386b850875a144a1a6575988669c5e4c57a",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "76194275",
+  "seller_url": "https://www.vinted.it/member/76194275",
+  "country": "",
+  "price": 7.0,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 9.9,
+  "old_total": null,
+  "level": "buono",
+  "group": "vinted|76194275",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 58,
+  "pokemon": "Growlithe",
+  "ref": "[EN] Hisuian Growlithe · Twilight Masquerade #181 · IR / AR",
+  "ref_kind": "cardex",
+  "good": 11.27,
+  "super": 8.05,
+  "trend": 16.1,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11070800788",
+  "title": "Lot 2 Cartes Pokémon 151 : Invitation d'Erika SAR 203/165 + Charisme de Giovanni Full Art 197/165, brand: Pokémon, condizioni: Ottime, 25.00 €, 26.95 €",
+  "url": "https://www.vinted.it/items/11070800788-lot-2-cartes-pokemon-151-invitation-derika-sar-203165-charisme-de-giovanni-full-art-197165",
+  "image": "https://images1.vinted.net/t/01_013f5_AL3VbqAsH7ejRL5gV6nb3Khw/310x430/03f37a8e.webp?s=4dae0257ccba2865fa92ab5a095c726181e33eb2",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "68171656",
+  "seller_url": "https://www.vinted.it/member/68171656",
+  "country": "",
+  "price": 26.95,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 29.85,
+  "old_total": null,
+  "level": "valutare",
+  "group": "vinted|68171656",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11070643817",
+  "title": "N's Reshiram AR IR Chasing Glory, brand: Pokémon, condizioni: Nuovo senza cartellino, 8.00 €, 9.10 €",
+  "url": "https://www.vinted.it/items/11070643817-ns-reshiram-ar-ir-chasing-glory",
+  "image": "https://images1.vinted.net/t/05_0076f_TQohVuWpeEQVitYCHzq7NQoJ/310x430/e18d30f8.webp?s=7f4470d9f5e12ce1ee53eaa8c4f4f441b5f0ef44",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "231939412",
+  "seller_url": "https://www.vinted.it/member/231939412",
+  "country": "",
+  "price": 9.1,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 12.0,
+  "old_total": null,
+  "level": "buono",
+  "group": "vinted|231939412",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 643,
+  "pokemon": "Reshiram",
+  "ref": "[EN] N's Reshiram · Journey Together #167 · IR / AR",
+  "ref_kind": "cardex",
+  "good": 13.11,
+  "super": 9.37,
+  "trend": 18.73,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11071382015",
+  "title": "Pokemon Bloodmoon Ursaluna ex 224 SAR, brand: Pokémon, condizioni: Nuovo senza cartellino, 8.00 €, 9.10 €",
+  "url": "https://www.vinted.it/items/11071382015-pokemon-bloodmoon-ursaluna-ex-224-sar",
+  "image": "https://images1.vinted.net/t/06_00c7c_PreRSZ3CHUkqgTzdVVn4uWAG/310x430/3e6b8ad7.webp?s=7678f2bcd8c7a4fa9b806910a40857167a09b99e",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "3138039578",
+  "seller_url": "https://www.vinted.it/member/3138039578",
+  "country": "",
+  "price": 9.1,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 12.0,
+  "old_total": null,
+  "level": "super",
+  "group": "vinted|3138039578",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 901,
+  "pokemon": "Ursaluna",
+  "ref": "[EN] Bloodmoon Ursaluna ex · Twilight Masquerade #216 · SIR / SAR",
+  "ref_kind": "cardex",
+  "good": 18.99,
+  "super": 13.56,
+  "trend": 27.13,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11071369883",
+  "title": "Lot cartes pokemon SAR japonaises, brand: Pokémon, condizioni: Ottime, 9.99 €, 11.19 €",
+  "url": "https://www.vinted.it/items/11071369883-lot-cartes-pokemon-sar-japonaises",
+  "image": "https://images1.vinted.net/t/04_018de_mC83sfjN1rSsZ7xCwZcdskvP/310x430/a317d759.webp?s=2d901f5fc3426eb63dcd5497d4d6ebbb9180b582",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "267957392",
+  "seller_url": "https://www.vinted.it/member/267957392",
+  "country": "",
+  "price": 11.19,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 14.09,
+  "old_total": null,
+  "level": "valutare",
+  "group": "vinted|267957392",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11070455857",
+  "title": "Ursaluna csv9.5C 247/208 SAR Pokémon Terastal Gathering, brand: Pokémon, condizioni: Ottime, 6.00 €, 7.00 €",
+  "url": "https://www.vinted.it/items/11070455857-ursaluna-csv95c-247208-sar-pokemon-terastal-gathering",
+  "image": "https://images1.vinted.net/t/03_01414_Qng9ng5JvprNJqgKar8t4edL/310x430/030feea7.webp?s=9b199303f48e0a5eb9afa49142064de5ae7fc4c3",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "161026905",
+  "seller_url": "https://www.vinted.it/member/161026905",
+  "country": "",
+  "price": 7.0,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 9.9,
+  "old_total": null,
+  "level": "super",
+  "group": "vinted|161026905",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 901,
+  "pokemon": "Ursaluna",
+  "ref": "[EN] Bloodmoon Ursaluna ex · Twilight Masquerade #216 · SIR / SAR",
+  "ref_kind": "cardex",
+  "good": 18.99,
+  "super": 13.56,
+  "trend": 27.13,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11070444645",
+  "title": "Ralts sv1S 083/078 AR Pokémon, brand: Pokémon, condizioni: Ottime, 11.00 €, 12.25 €",
+  "url": "https://www.vinted.it/items/11070444645-ralts-sv1s-083078-ar-pokemon",
+  "image": "https://images1.vinted.net/t/06_0154e_h434RMcqbU5ALiu96mDgTLwq/310x430/916740bf.webp?s=ad251dc1d23719b0ce4f8a64d94efd5ba34bfbab",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "161026905",
+  "seller_url": "https://www.vinted.it/member/161026905",
+  "country": "",
+  "price": 12.25,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 15.15,
+  "old_total": null,
+  "level": "super",
+  "group": "vinted|161026905",
+  "type": "carta",
+  "missing": true,
+  "check": [],
+  "dex": 280,
+  "pokemon": "Ralts",
+  "ref": "[EN] Ralts · Scarlet & Violet #211 · IR / AR",
+  "ref_kind": "cardex",
+  "good": 21.97,
+  "super": 15.69,
+  "trend": 31.38,
+  "lang_note": "",
+  "missing_names": [],
+  "detail": [],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
+  "id": "vinted:11070448539",
+  "title": "Lotto 146 carte Pokémon + carte rare e speciali – Kecleon AR, Maushold, Zacian V, brand: Pokémon, condizioni: Nuovo senza cartellino, 35.00 €, 37.45 €",
+  "url": "https://www.vinted.it/items/11070448539-lotto-146-carte-pokemon-carte-rare-e-speciali-kecleon-ar-maushold-zacian-v",
+  "image": "https://images1.vinted.net/t/06_012ba_WmZee7dr7xM6vEsZBixGFN1E/310x430/fc4dc7c3.webp?s=a1eaad0292ee9fdcf8773273453326046bcde61c",
+  "source": "vinted.it",
+  "platform": "vinted",
+  "seller": "289268410",
+  "seller_url": "https://www.vinted.it/member/289268410",
+  "country": "",
+  "price": 37.45,
+  "ship": 2.9,
+  "ship_est": true,
+  "total": 40.35,
+  "old_total": null,
+  "level": "super",
+  "group": "vinted|289268410",
+  "type": "lotto",
+  "missing": true,
+  "check": [],
+  "dex": null,
+  "pokemon": null,
+  "ref": null,
+  "ref_kind": null,
+  "good": null,
+  "super": null,
+  "trend": null,
+  "lang_note": "",
+  "missing_names": [
+   "Kecleon",
+   "Maushold",
+   "Zacian"
+  ],
+  "detail": [
+   "Pokémon mancanti citati: 3 (soglia somma 4,60 €)",
+   "146 carte → 0,28 € a carta"
+  ],
+  "first_seen": "2026-12-03T14:03:10+00:00",
+  "last_seen": "2026-12-03T14:03:10+00:00"
+ },
+ {
   "id": "ebay:366856611648",
   "title": "IN STOCK Pokemon Card Japanese M5 Abyss Eye Goldeen AR M5-084/081 Alt Art NM",
   "url": "https://www.ebay.com/itm/366856611648?_skw=pokemon+%28illustration+rare%2Cspecial+illustration+rare%2Calt+art%2Calternate+art%29&hash=item556a5ba740:g:yRoAAeSwpmZqD7A5",
@@ -13,7 +736,7 @@
   "ship": 7.36,
   "ship_est": false,
   "total": 18.51,
-  "old_total": null,
+  "old_total": 18.51,
   "level": "super",
   "group": "solo|ebay:366856611648",
   "type": "lotto",
@@ -35,7 +758,7 @@
    "81 carte → 0,23 € a carta"
   ],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:366856534229",
@@ -51,7 +774,7 @@
   "ship": 7.36,
   "ship_est": false,
   "total": 21.61,
-  "old_total": null,
+  "old_total": 21.61,
   "level": "super",
   "group": "solo|ebay:366856534229",
   "type": "lotto",
@@ -70,7 +793,7 @@
    "76 carte → 0,28 € a carta"
   ],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:307315909583",
@@ -86,7 +809,7 @@
   "ship": 4.59,
   "ship_est": false,
   "total": 56.1,
-  "old_total": null,
+  "old_total": 56.1,
   "level": "super",
   "group": "solo|ebay:307315909583",
   "type": "lotto",
@@ -108,7 +831,7 @@
    "172 carte → 0,33 € a carta"
   ],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:287776552212",
@@ -292,16 +1015,16 @@
   "image": "https://images1.vinted.net/t/02_01022_53vUzNdh9TCwerpYxtBT8JLf/310x430/6f35474b.webp?s=75e26a3db678858524865388758db1ac77794ef2",
   "source": "vinted.it",
   "platform": "vinted",
-  "seller": "172293344",
-  "seller_url": "https://www.vinted.it/member/172293344",
+  "seller": "",
+  "seller_url": "",
   "country": "",
   "price": 9.0,
   "ship": 2.9,
   "ship_est": true,
   "total": 11.9,
-  "old_total": null,
+  "old_total": 11.9,
   "level": "super",
-  "group": "vinted|172293344",
+  "group": "solo|vinted:11069075868",
   "type": "carta",
   "missing": true,
   "check": [],
@@ -316,7 +1039,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11069400377",
@@ -325,16 +1048,16 @@
   "image": "https://images1.vinted.net/t/01_00c88_V6RDUs7pS5BZH618XNBTobnq/310x430/3b18e832.webp?s=9d884ce7b42c4b34e297a89f48f471a49d486320",
   "source": "vinted.it",
   "platform": "vinted",
-  "seller": "3204227654",
-  "seller_url": "https://www.vinted.it/member/3204227654",
+  "seller": "",
+  "seller_url": "",
   "country": "",
   "price": 105.69,
   "ship": 2.9,
   "ship_est": true,
   "total": 108.59,
-  "old_total": null,
+  "old_total": 108.59,
   "level": "super",
-  "group": "vinted|3204227654",
+  "group": "solo|vinted:11069400377",
   "type": "carta",
   "missing": true,
   "check": [],
@@ -349,7 +1072,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11069051484",
@@ -358,16 +1081,16 @@
   "image": "https://images1.vinted.net/t/02_0059f_re3dar2AJyfsQHZp3r7WriFw/310x430/4fe76cec.webp?s=28ea42e9ec8f9c7ba4b0536f2683a5d58100eaf5",
   "source": "vinted.it",
   "platform": "vinted",
-  "seller": "3139679636",
-  "seller_url": "https://www.vinted.it/member/3139679636",
+  "seller": "",
+  "seller_url": "",
   "country": "",
   "price": 5.43,
   "ship": 2.9,
   "ship_est": true,
   "total": 8.33,
-  "old_total": null,
+  "old_total": 8.33,
   "level": "buono",
-  "group": "vinted|3139679636",
+  "group": "solo|vinted:11069051484",
   "type": "lotto",
   "missing": true,
   "check": [],
@@ -388,7 +1111,7 @@
    "5 carte → 1,67 € a carta"
   ],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11068777018",
@@ -397,16 +1120,16 @@
   "image": "https://images1.vinted.net/t/01_005e4_9HG6iDvXaods4GycM7i3XrSa/310x430/5673248c.webp?s=70db1fb6a9149c0b1ad98a0e8caa60d0941f4a65",
   "source": "vinted.it",
   "platform": "vinted",
-  "seller": "100135364",
-  "seller_url": "https://www.vinted.it/member/100135364",
+  "seller": "",
+  "seller_url": "",
   "country": "",
   "price": 22.75,
   "ship": 2.9,
   "ship_est": true,
   "total": 25.65,
-  "old_total": null,
+  "old_total": 25.65,
   "level": "super",
-  "group": "vinted|100135364",
+  "group": "solo|vinted:11068777018",
   "type": "carta",
   "missing": true,
   "check": [],
@@ -421,7 +1144,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T11:54:49+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11070066548",
@@ -526,12 +1249,12 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T09:24:10+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:377690361898",
   "title": "Pokemon Cinese CSV9.5C Terastal Gathering 248/208 SAR EX Card Terapagos Holo ",
-  "url": "https://www.ebay.it/itm/377690361898?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item57f019902a:g:rIAAAeSweGhqrYJF",
+  "url": "https://www.ebay.it/itm/377690361898?_skw=%22Terapagos%22+pokemon+%28illustration+rare%2Cart+rare%2Cir%2Csir%2Csar%2Calt+art%2Ctrainer+gallery%2Cgalarian+gallery%29&hash=item57f019902a:g:rIAAAeSweGhqrYJF",
   "image": "https://i.ebayimg.com/images/g/rIAAAeSweGhqrYJF/s-l225.jpg",
   "source": "ebay.it",
   "platform": "ebay",
@@ -559,7 +1282,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T09:24:10+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:377699010833",
@@ -1142,7 +1865,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T06:39:26+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:920212623128",
@@ -1175,7 +1898,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T06:39:26+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:920212616215",
@@ -1208,7 +1931,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T06:39:26+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:860199304850",
@@ -1312,7 +2035,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T06:39:26+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:860199293759",
@@ -1587,7 +2310,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-03T04:10:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:237223974772",
@@ -1628,7 +2351,7 @@
    "13 carte → 4,06 € a carta"
   ],
   "first_seen": "2026-12-03T04:10:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820428969090",
@@ -1901,7 +2624,7 @@
    "128 carte → 0,18 € a carta"
   ],
   "first_seen": "2026-12-03T04:10:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:860198469063",
@@ -1936,7 +2659,7 @@
    "4 carte → 1,60 € a carta"
   ],
   "first_seen": "2026-12-03T01:29:28+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:920211782148",
@@ -2138,7 +2861,7 @@
    "6 carte → 0,80 € a carta"
   ],
   "first_seen": "2026-12-03T01:29:28+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:366853083722",
@@ -2411,7 +3134,7 @@
    "197 carte → 1,14 € a carta"
   ],
   "first_seen": "2026-12-02T23:26:10+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:206742702453",
@@ -2483,7 +3206,7 @@
    "100 carte → 0,44 € a carta"
   ],
   "first_seen": "2026-12-02T23:26:10+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:227643814822",
@@ -2586,7 +3309,7 @@
    "Pokémon mancanti citati: 1 (soglia somma 12,53 €)"
   ],
   "first_seen": "2026-12-02T23:26:10+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11065528607",
@@ -3128,7 +3851,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T21:29:59+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820427710601",
@@ -3194,7 +3917,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T21:29:59+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11064716044",
@@ -3502,7 +4225,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168900871226",
@@ -3574,7 +4297,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:198840487996",
@@ -3613,7 +4336,7 @@
    "128 carte → 0,08 € a carta"
   ],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:377696839071",
@@ -4184,7 +4907,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475811472",
@@ -4219,7 +4942,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:471487540",
@@ -4252,7 +4975,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476077621",
@@ -4285,7 +5008,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476017491",
@@ -4320,7 +5043,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475765151",
@@ -4353,7 +5076,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475817250",
@@ -4386,7 +5109,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475784900",
@@ -4419,7 +5142,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475798064",
@@ -4452,7 +5175,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:457423484",
@@ -4485,7 +5208,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475633806",
@@ -4518,7 +5241,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475593182",
@@ -4551,7 +5274,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475673259",
@@ -4584,7 +5307,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476098041",
@@ -4617,7 +5340,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:459357339",
@@ -4650,7 +5373,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475641856",
@@ -4683,7 +5406,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475798118",
@@ -4716,7 +5439,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475661442",
@@ -4749,7 +5472,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454814996",
@@ -4782,7 +5505,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476098777",
@@ -4815,7 +5538,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476017492",
@@ -4848,7 +5571,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476094992",
@@ -4881,7 +5604,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:467566767",
@@ -4914,7 +5637,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:468627339",
@@ -4947,7 +5670,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475673179",
@@ -4980,7 +5703,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:471675114",
@@ -5013,7 +5736,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:466150988",
@@ -5046,7 +5769,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T19:24:20+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820427074690",
@@ -5079,7 +5802,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:840185809881",
@@ -5184,14 +5907,14 @@
    "128 carte → 0,23 € a carta"
   ],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:257882276374",
-  "title": "Terapagos ex 179/217 Pokemon Aufgestiegene Helden Full Art Illustration Rare NM/M",
-  "url": "https://www.ebay.de/itm/257882276374?_skw=pokemon+%28illustration+rare%2Cspecial+illustration+rare%2Calt+art%2Calternate+art%29&hash=item3c0afb4216:g:F8cAAeSwmq1rEDOL",
+  "title": "Terapagos ex 179/217 Pokemon Ascended Heroes Full Art Illustration Rare NM/M",
+  "url": "https://www.ebay.it/itm/257882276374?_skw=%22Terapagos%22+pokemon+%28illustration+rare%2Cart+rare%2Cir%2Csir%2Csar%2Calt+art%2Ctrainer+gallery%2Cgalarian+gallery%29&hash=item3c0afb4216:g:F8cAAeSwmq1rEDOL",
   "image": "https://i.ebayimg.com/images/g/F8cAAeSwmq1rEDOL/s-l225.jpg",
-  "source": "ebay.de",
+  "source": "ebay.it",
   "platform": "ebay",
   "seller": "",
   "seller_url": "",
@@ -5217,7 +5940,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:147709444606",
@@ -5256,7 +5979,7 @@
    "128 carte → 0,09 € a carta"
   ],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:307314543752",
@@ -5454,7 +6177,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475621957",
@@ -5487,7 +6210,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476098085",
@@ -5520,7 +6243,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476086224",
@@ -5553,7 +6276,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474497255",
@@ -5586,7 +6309,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:476095000",
@@ -5619,7 +6342,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475806126",
@@ -5652,7 +6375,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475579302",
@@ -5685,7 +6408,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T17:15:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475530717",
@@ -5951,7 +6674,7 @@
    "150 carte → 1,45 € a carta"
   ],
   "first_seen": "2026-12-02T12:32:48+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:920209450446",
@@ -7783,7 +8506,7 @@
    "128 carte → 0,09 € a carta"
   ],
   "first_seen": "2026-12-02T07:44:40+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:257875958891",
@@ -8021,7 +8744,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T07:44:40+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475596183",
@@ -8054,7 +8777,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T07:44:40+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:267860718448",
@@ -8323,7 +9046,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T05:24:16+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820424456896",
@@ -8361,7 +9084,7 @@
    "22 carte → 0,91 € a carta"
   ],
   "first_seen": "2026-12-02T05:24:16+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168884777398",
@@ -8394,7 +9117,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T05:24:16+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11054337322",
@@ -8493,7 +9216,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168884789308",
@@ -8526,7 +9249,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168884768821",
@@ -8559,7 +9282,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168884795124",
@@ -8592,7 +9315,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168884757070",
@@ -8625,7 +9348,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:168884760644",
@@ -8658,7 +9381,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:128228242809",
@@ -8693,7 +9416,7 @@
    "60 carte → 1,30 € a carta"
   ],
   "first_seen": "2026-12-02T03:05:36+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11054002143",
@@ -9006,7 +9729,7 @@
    "140 carte → 0,20 € a carta"
   ],
   "first_seen": "2026-12-02T00:41:35+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11053084952",
@@ -9910,7 +10633,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T21:12:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475205688",
@@ -9943,7 +10666,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T21:12:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475569000",
@@ -10278,7 +11001,7 @@
    "11 carte → 5,09 € a carta"
   ],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:227641638263",
@@ -10316,7 +11039,7 @@
    "88 carte → 0,96 € a carta"
   ],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820422385475",
@@ -10354,7 +11077,7 @@
  {
   "id": "ebay:820422641908",
   "title": "Pecharunt ex SAR 241/208 CSV9.5C Simplified Chinese Pokemon Card NM",
-  "url": "https://www.ebay.co.uk/itm/820422641908?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=itembf050008f4:g:FEAAAeSwr~RrDxKd",
+  "url": "https://www.ebay.co.uk/itm/820422641908?_skw=%22Pecharunt%22+pokemon+%28illustration+rare%2Cart+rare%2Cir%2Csir%2Csar%2Calt+art%2Ctrainer+gallery%2Cgalarian+gallery%29&hash=itembf050008f4:g:FEAAAeSwr~RrDxKd",
   "image": "https://i.ebayimg.com/images/g/FEAAAeSwr~RrDxKd/s-l225.jpg",
   "source": "ebay.co.uk",
   "platform": "ebay",
@@ -10365,7 +11088,7 @@
   "ship": 2.5,
   "ship_est": true,
   "total": 6.33,
-  "old_total": null,
+  "old_total": 6.33,
   "level": "buono",
   "group": "solo|ebay:820422641908",
   "type": "carta",
@@ -10382,12 +11105,12 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-01T19:03:00+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:227641677611",
   "title": "Pokemon Chinese Pecharunt ex SAR 241/208 CSV9.5C Terastal Grand Gathering",
-  "url": "https://www.ebay.co.uk/itm/227641677611?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item350080572b:g:0NQAAeSwSr1rDwjD",
+  "url": "https://www.ebay.co.uk/itm/227641677611?_skw=%22Pecharunt%22+pokemon+%28illustration+rare%2Cart+rare%2Cir%2Csir%2Csar%2Calt+art%2Ctrainer+gallery%2Cgalarian+gallery%29&hash=item350080572b:g:0NQAAeSwSr1rDwjD",
   "image": "https://i.ebayimg.com/images/g/0NQAAeSwSr1rDwjD/s-l225.jpg",
   "source": "ebay.co.uk",
   "platform": "ebay",
@@ -10398,7 +11121,7 @@
   "ship": 2.5,
   "ship_est": true,
   "total": 6.34,
-  "old_total": null,
+  "old_total": 6.34,
   "level": "buono",
   "group": "solo|ebay:227641677611",
   "type": "carta",
@@ -10415,7 +11138,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-01T19:03:00+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:327487334601",
@@ -10650,7 +11373,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475207132",
@@ -10685,7 +11408,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:452955062",
@@ -10718,7 +11441,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475480890",
@@ -10751,7 +11474,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475207045",
@@ -10819,7 +11542,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:460126774",
@@ -10885,7 +11608,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475213545",
@@ -10918,7 +11641,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:463962464",
@@ -10951,7 +11674,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475213414",
@@ -10986,7 +11709,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475213779",
@@ -11019,7 +11742,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:465546876",
@@ -11052,7 +11775,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475478680",
@@ -11087,7 +11810,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475230869",
@@ -11122,7 +11845,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475541033",
@@ -11155,7 +11878,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475266287",
@@ -11188,7 +11911,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475230165",
@@ -11223,7 +11946,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475360108",
@@ -11256,7 +11979,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T19:03:00+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:307312524385",
@@ -11444,7 +12167,7 @@
    "191 carte → 0,44 € a carta"
   ],
   "first_seen": "2026-12-01T17:03:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:227641495230",
@@ -12093,7 +12816,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T17:03:38+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475568887",
@@ -12126,7 +12849,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T17:03:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:860160060714",
@@ -12164,7 +12887,7 @@
    "5 carte → 4,68 € a carta"
   ],
   "first_seen": "2026-12-01T15:08:40+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:307312357623",
@@ -12866,7 +13589,7 @@
    "98 carte → 0,57 € a carta"
   ],
   "first_seen": "2026-12-01T12:56:37+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820421452724",
@@ -13158,7 +13881,7 @@
    "191 carte → 1,32 € a carta"
   ],
   "first_seen": "2026-12-01T12:56:37+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:227641221949",
@@ -13193,7 +13916,7 @@
    "191 carte → 0,34 € a carta"
   ],
   "first_seen": "2026-12-01T12:56:37+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:307312035666",
@@ -13228,7 +13951,7 @@
    "165 carte → 0,35 € a carta"
   ],
   "first_seen": "2026-12-01T12:56:37+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:307311964709",
@@ -13617,7 +14340,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-12-01T12:56:37+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11044024853",
@@ -15399,7 +16122,7 @@
    "6 carte → 2,26 € a carta"
   ],
   "first_seen": "2026-12-01T07:45:41+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11008019929",
@@ -16038,7 +16761,7 @@
    "48 carte → 1,68 € a carta"
   ],
   "first_seen": "2026-12-01T00:45:46+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:800986810032",
@@ -16467,7 +17190,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T22:18:11+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:267859252151",
@@ -16634,7 +17357,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T22:18:11+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:206737693792",
@@ -16916,7 +17639,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T20:14:00+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:377690241215",
@@ -16949,7 +17672,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T20:14:00+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:840179746330",
@@ -17224,18 +17947,18 @@
  },
  {
   "id": "ebay:327485383434",
-  "title": "Terapagos ex SAR 226/187 SV8a Terastal Fest ex - Pokemon Karte Japanisch",
-  "url": "https://www.ebay.de/itm/327485383434?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item4c3fa6630a:g:grIAAeSw6mZrDbhZ",
+  "title": "Terapagos ex SAR 226/187 SV8a Terastal Fest ex - Pokemon Card Japanese",
+  "url": "https://www.ebay.it/itm/327485383434?_skw=%22Terapagos%22+pokemon+%28illustration+rare%2Cart+rare%2Cir%2Csir%2Csar%2Calt+art%2Ctrainer+gallery%2Cgalarian+gallery%29&hash=item4c3fa6630a:g:grIAAeSw6mZrDbhZ",
   "image": "https://i.ebayimg.com/images/g/grIAAeSw6mZrDbhZ/s-l225.jpg",
-  "source": "ebay.de",
+  "source": "ebay.it",
   "platform": "ebay",
   "seller": "",
   "seller_url": "",
   "country": "GB",
-  "price": 5.32,
-  "ship": 13.67,
+  "price": 5.33,
+  "ship": 13.7,
   "ship_est": false,
-  "total": 18.99,
+  "total": 19.03,
   "old_total": 18.99,
   "level": "buono",
   "group": "solo|ebay:327485383434",
@@ -17253,7 +17976,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-01T10:36:18+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:377689936601",
@@ -17319,7 +18042,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11036514003",
@@ -17531,7 +18254,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:470615580",
@@ -17597,7 +18320,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:470012412",
@@ -17630,7 +18353,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:342324844",
@@ -17663,7 +18386,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474971606",
@@ -17696,7 +18419,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473577285",
@@ -17729,7 +18452,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:470331450",
@@ -17762,7 +18485,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475172050",
@@ -17795,7 +18518,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474979721",
@@ -17863,7 +18586,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475131342",
@@ -17896,7 +18619,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475131382",
@@ -17929,7 +18652,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475108871",
@@ -17995,7 +18718,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T19:01:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:442347488",
@@ -18336,7 +19059,7 @@
    "3 carte → 1,55 € a carta"
   ],
   "first_seen": "2026-11-30T17:46:08+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11035710459",
@@ -18470,7 +19193,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T17:46:08+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:295929409",
@@ -18503,7 +19226,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T17:46:08+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:475193753",
@@ -18536,7 +19259,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T17:46:08+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:237217715732",
@@ -18922,7 +19645,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T16:31:48+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474990744",
@@ -18955,7 +19678,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T16:31:48+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:390192124",
@@ -19021,7 +19744,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-30T16:31:48+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:407399833379",
@@ -19587,7 +20310,7 @@
    "51 carte → 0,57 € a carta"
   ],
   "first_seen": "2026-11-30T14:09:48+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11032822482",
@@ -21502,7 +22225,7 @@
    "9 carte → 5,80 € a carta"
   ],
   "first_seen": "2026-11-30T05:38:03+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:377688192140",
@@ -22190,7 +22913,7 @@
    "18 carte → 1,82 € a carta"
   ],
   "first_seen": "2026-11-30T01:56:34+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:257878365240",
@@ -23546,7 +24269,7 @@
    "100 carte → 0,49 € a carta"
   ],
   "first_seen": "2026-11-29T19:29:02+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:920198848337",
@@ -23618,7 +24341,7 @@
    "84 carte → 0,34 € a carta"
   ],
   "first_seen": "2026-11-29T19:29:02+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:820414021521",
@@ -24133,7 +24856,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474788935",
@@ -24166,7 +24889,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474926629",
@@ -24199,7 +24922,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474755458",
@@ -24232,7 +24955,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474861794",
@@ -24298,7 +25021,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474940330",
@@ -24331,7 +25054,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474786369",
@@ -24364,7 +25087,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:466967589",
@@ -24430,7 +25153,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474789233",
@@ -24463,7 +25186,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474827917",
@@ -24496,7 +25219,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474789107",
@@ -24529,7 +25252,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474789075",
@@ -24562,7 +25285,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:472594638",
@@ -24595,7 +25318,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:359897141",
@@ -24628,7 +25351,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:467282873",
@@ -24694,7 +25417,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474948754",
@@ -24760,7 +25483,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474910246",
@@ -24793,7 +25516,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474851318",
@@ -24859,7 +25582,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T18:15:29+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:880162630788",
@@ -25158,7 +25881,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T17:19:41+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474755398",
@@ -25191,7 +25914,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T17:19:41+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474755421",
@@ -25323,7 +26046,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T17:19:41+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474953570",
@@ -25356,7 +26079,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T17:19:41+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474788393",
@@ -25455,7 +26178,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T17:19:41+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474936970",
@@ -25798,7 +26521,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T16:19:50+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:465413015",
@@ -25831,7 +26554,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T16:19:50+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474861801",
@@ -25864,7 +26587,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T16:19:50+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474940415",
@@ -25897,7 +26620,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-29T16:19:50+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:257875958888",
@@ -26470,7 +27193,7 @@
    "135 carte → 0,23 € a carta"
   ],
   "first_seen": "2026-11-29T12:22:15+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:198832948150",
@@ -27108,7 +27831,7 @@
    "500 carte → 0,56 € a carta"
   ],
   "first_seen": "2026-11-29T09:23:38+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:227637653804",
@@ -27181,7 +27904,7 @@
    "Pokémon mancanti citati: 4 (soglia somma 152,03 €)"
   ],
   "first_seen": "2026-11-29T08:23:42+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:11011788352",
@@ -30386,7 +31109,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T18:19:14+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474556899",
@@ -30558,7 +31281,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474503821",
@@ -30624,7 +31347,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474736935",
@@ -30657,7 +31380,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474737325",
@@ -30690,7 +31413,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474574851",
@@ -30789,7 +31512,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474753654",
@@ -30822,7 +31545,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474746659",
@@ -30855,7 +31578,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474596176",
@@ -30890,7 +31613,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474491266",
@@ -30956,7 +31679,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474530155",
@@ -31090,7 +31813,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474741647",
@@ -31156,7 +31879,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474741610",
@@ -31222,7 +31945,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474741611",
@@ -31255,7 +31978,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474741737",
@@ -31387,7 +32110,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:468268561",
@@ -31486,7 +32209,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474527703",
@@ -31519,7 +32242,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474610626",
@@ -31620,7 +32343,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:463378969",
@@ -31653,7 +32376,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-28T17:29:05+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:840173412233",
@@ -34330,7 +35053,7 @@
    "2 carte → 28,73 € a carta"
   ],
   "first_seen": "2026-11-28T06:28:04+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:137969556750",
@@ -34631,7 +35354,7 @@
    "180 carte → 1,50 € a carta"
   ],
   "first_seen": "2026-11-28T03:08:01+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:117546534998",
@@ -37124,7 +37847,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T19:44:25+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:10993004348",
@@ -37227,10 +37950,10 @@
  },
  {
   "id": "ebay:287763386776",
-  "title": "Pokemon 30th Lot X10 Pikachu, Kommo-o , Drifloon art rare, Mew Ex And Espeon Ex",
-  "url": "https://www.ebay.it/itm/287763386776?_skw=pokemon+%28lotto%2Clot%2Cbundle%2Cjoblot%29+%28alt+art%2Cir%2Csir%2Cillustration+rare%2Cart+rare%29&hash=item430008d198:g:dQgAAeSwYxdrCcrO",
+  "title": "Pokemon 30th Lot X10 Pikachu, Kommo-o, Drifloon Art Rare, Mew Ex Und Espeon Ex",
+  "url": "https://www.ebay.de/itm/287763386776?_skw=pokemon+%28lotto%2Clot%2Cbundle%2Cjoblot%29+%28alt+art%2Cir%2Csir%2Cillustration+rare%2Cart+rare%29&hash=item430008d198:g:dQgAAeSwYxdrCcrO",
   "image": "https://i.ebayimg.com/images/g/dQgAAeSwYxdrCcrO/s-l225.jpg",
-  "source": "ebay.it",
+  "source": "ebay.de",
   "platform": "ebay",
   "seller": "",
   "seller_url": "",
@@ -37239,7 +37962,7 @@
   "ship": 13.89,
   "ship_est": false,
   "total": 25.61,
-  "old_total": 27.11,
+  "old_total": 25.61,
   "level": "super",
   "group": "solo|ebay:287763386776",
   "type": "lotto",
@@ -37265,7 +37988,7 @@
    "10 carte → 2,56 € a carta"
   ],
   "first_seen": "2026-11-27T18:35:30+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:800974375955",
@@ -37661,7 +38384,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T18:35:30+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474165687",
@@ -38334,7 +39057,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:458632211",
@@ -38367,7 +39090,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:456935624",
@@ -38400,7 +39123,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:415110661",
@@ -38433,7 +39156,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454842633",
@@ -38466,7 +39189,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473992823",
@@ -38532,7 +39255,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474201835",
@@ -38598,7 +39321,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474350569",
@@ -38631,7 +39354,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:451148804",
@@ -38732,7 +39455,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:441092018",
@@ -38765,7 +39488,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:443337730",
@@ -38831,7 +39554,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474340954",
@@ -38864,7 +39587,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:419243969",
@@ -38897,7 +39620,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454727439",
@@ -38930,7 +39653,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454841977",
@@ -38963,7 +39686,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474004298",
@@ -38998,7 +39721,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474165532",
@@ -39031,7 +39754,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:463059760",
@@ -39064,7 +39787,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474304037",
@@ -39231,7 +39954,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474150926",
@@ -39264,7 +39987,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474348178",
@@ -39330,7 +40053,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:458624894",
@@ -39363,7 +40086,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:465569714",
@@ -39431,7 +40154,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474343072",
@@ -39464,7 +40187,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:451141497",
@@ -39497,7 +40220,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:368987147",
@@ -39530,7 +40253,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474439970",
@@ -39662,7 +40385,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:458700492",
@@ -39695,7 +40418,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T17:38:51+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474233208",
@@ -40157,7 +40880,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T16:39:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474155059",
@@ -40289,7 +41012,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T16:39:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474181378",
@@ -40322,7 +41045,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T16:39:45+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474042795",
@@ -40388,7 +41111,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T16:39:45+00:00",
-  "last_seen": "2026-12-03T11:54:49+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474398640",
@@ -44893,11 +45616,11 @@
   "seller": "",
   "seller_url": "",
   "country": "US",
-  "price": 6.72,
-  "ship": 12.67,
+  "price": 6.53,
+  "ship": 12.81,
   "ship_est": false,
-  "total": 19.39,
-  "old_total": null,
+  "total": 19.34,
+  "old_total": 19.39,
   "level": "buono",
   "group": "solo|ebay:147634866558",
   "type": "carta",
@@ -44914,7 +45637,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T03:14:35+00:00",
-  "last_seen": "2026-11-27T03:14:35+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:147634866466",
@@ -44926,11 +45649,11 @@
   "seller": "",
   "seller_url": "",
   "country": "US",
-  "price": 6.72,
-  "ship": 12.67,
+  "price": 6.53,
+  "ship": 12.81,
   "ship_est": false,
-  "total": 19.39,
-  "old_total": null,
+  "total": 19.34,
+  "old_total": 19.39,
   "level": "buono",
   "group": "solo|ebay:147634866466",
   "type": "carta",
@@ -44947,7 +45670,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T03:14:35+00:00",
-  "last_seen": "2026-11-27T03:14:35+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "ebay:278429258651",
@@ -45029,7 +45752,7 @@
   "ship": 2.5,
   "ship_est": true,
   "total": 13.49,
-  "old_total": null,
+  "old_total": 13.49,
   "level": "super",
   "group": "solo|ebay:198743985772",
   "type": "carta",
@@ -45046,7 +45769,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-27T03:14:35+00:00",
-  "last_seen": "2026-11-27T03:14:35+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "vinted:10985269423",
@@ -48533,7 +49256,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:463219930",
@@ -48566,7 +49289,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:400451231",
@@ -48599,7 +49322,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454843728",
@@ -48632,7 +49355,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474123888",
@@ -48698,7 +49421,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:457726383",
@@ -48733,7 +49456,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473873663",
@@ -48799,7 +49522,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454841778",
@@ -48832,7 +49555,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474112114",
@@ -48867,7 +49590,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474125697",
@@ -48966,7 +49689,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474123885",
@@ -49032,7 +49755,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454841534",
@@ -49065,7 +49788,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474023787",
@@ -49098,7 +49821,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:458391371",
@@ -49131,7 +49854,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474125701",
@@ -49296,7 +50019,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473934482",
@@ -49395,7 +50118,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:453309468",
@@ -49428,7 +50151,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:341557768",
@@ -49496,7 +50219,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:455145009",
@@ -49531,7 +50254,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:466962930",
@@ -49564,7 +50287,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454869424",
@@ -49599,7 +50322,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454869427",
@@ -49632,7 +50355,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:465161314",
@@ -49698,7 +50421,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:454868948",
@@ -49731,7 +50454,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:466963726",
@@ -49797,7 +50520,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473874781",
@@ -49830,7 +50553,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:412184451",
@@ -49863,7 +50586,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474023803",
@@ -49896,7 +50619,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:471668306",
@@ -49929,7 +50652,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:456946090",
@@ -49962,7 +50685,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473846624",
@@ -50028,7 +50751,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474106187",
@@ -50061,7 +50784,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:474125730",
@@ -50127,7 +50850,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:466966485",
@@ -50160,7 +50883,7 @@
   "missing_names": [],
   "detail": [],
   "first_seen": "2026-11-26T17:21:42+00:00",
-  "last_seen": "2026-12-03T09:24:10+00:00"
+  "last_seen": "2026-12-03T14:03:10+00:00"
  },
  {
   "id": "cardtrader:473887503",
@@ -50262,702 +50985,5 @@
   ],
   "first_seen": "2026-11-26T16:00:19+00:00",
   "last_seen": "2026-12-02T23:26:10+00:00"
- },
- {
-  "id": "vinted:10979850301",
-  "title": "Lot 2 cartes Pokémon Lougaroc 138/128 + Miaouss 144/128 AR Illustration Rare 30 ans (30C) FR NM",
-  "url": "https://www.vinted.it/items/10979850301-lot-2-cartes-pokemon-lougaroc-138128-miaouss-144128-ar-illustration-rare-30-ans-30c-fr-nm",
-  "image": "https://images1.vinted.net/t/01_0172a_KQXLb1DuYSFcK6odBkigr6HG/310x430/f9ec19d9.webp?s=bfaf017339b8a25033c27f28c61bec528b03eea3",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "36603373",
-  "seller_url": "https://www.vinted.it/member/36603373",
-  "country": "",
-  "price": 8.05,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 10.95,
-  "old_total": null,
-  "level": "super",
-  "group": "vinted|36603373",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [
-   "128 carte → 0,09 € a carta"
-  ],
-  "first_seen": "2026-11-26T16:00:19+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "vinted:10979663536",
-  "title": "Dragapult ar JAP m2a 212",
-  "url": "https://www.vinted.it/items/10979663536-dragapult-ar-jap-m2a-212",
-  "image": "https://images1.vinted.net/t/06_017f0_jQgkFKMPW4zNcqhdXTuR3bNs/310x430/f54a49b5.webp?s=7c621568e7068c7c028bde8c6d7b3a0fd6239889",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "3126321552",
-  "seller_url": "https://www.vinted.it/member/3126321552",
-  "country": "",
-  "price": 3.84,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 6.74,
-  "old_total": null,
-  "level": "super",
-  "group": "vinted|3126321552",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 887,
-  "pokemon": "Dragapult",
-  "ref": "[EN] Dragapult ex · Prismatic Evolutions #165 · SIR / SAR",
-  "ref_kind": "cardex",
-  "good": 58.27,
-  "super": 41.62,
-  "trend": 83.25,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T16:00:19+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "vinted:10979893833",
-  "title": "Lotto AR 30 anniversario",
-  "url": "https://www.vinted.it/items/10979893833-lotto-ar-30-anniversario",
-  "image": "https://images1.vinted.net/t/01_00501_akoTzGfdf69KAEWCmnn6qnLn/310x430/68792877.webp?s=265f8b0d5722393bcb02e2abee267c38be0fe0ed",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "227339813",
-  "seller_url": "https://www.vinted.it/member/227339813",
-  "country": "",
-  "price": 8.05,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 10.95,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|227339813",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T16:00:19+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "vinted:10979685122",
-  "title": "Lotto 30esimo Pokémon Ex/Ar/Promo",
-  "url": "https://www.vinted.it/items/10979685122-lotto-30esimo-pokemon-exarpromo",
-  "image": "https://images1.vinted.net/t/03_01923_MxUKSU9E1vKAk7U3u1hcvN5w/310x430/8d6982cf.webp?s=401d9b6339972d81bd2123d3e396827aa27b693f",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "127509873",
-  "seller_url": "https://www.vinted.it/member/127509873",
-  "country": "",
-  "price": 16.45,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 19.35,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|127509873",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T16:00:19+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "ebay:377678941826",
-  "title": "Pokemon TCG 30th Anniversary Illustration Rare Cards Bundle",
-  "url": "https://www.ebay.it/itm/377678941826?_skw=pokemon+%28illustration+rare%2Cspecial+illustration+rare%2Calt+art%2Calternate+art%29&hash=item57ef6b4e82:g:EYUAAeSwm6prCEU6",
-  "image": "https://i.ebayimg.com/images/g/EYUAAeSwm6prCEU6/s-l225.jpg",
-  "source": "ebay.it",
-  "platform": "ebay",
-  "seller": "",
-  "seller_url": "",
-  "country": "GB",
-  "price": 6.67,
-  "ship": 13.93,
-  "ship_est": false,
-  "total": 20.6,
-  "old_total": null,
-  "level": "valutare",
-  "group": "solo|ebay:377678941826",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "ebay:800969644190",
-  "title": "Giratina R 016/054 SM10a GG End Carta Pokemon Giapponese",
-  "url": "https://www.ebay.it/itm/800969644190?_skw=pokemon+%28trainer+gallery%2Cgalarian+gallery%2CTG%2CGG%29&hash=itemba7d82d89e:g:QC8AAeSwM-prCELu",
-  "image": "https://i.ebayimg.com/images/g/QC8AAeSwM-prCELu/s-l225.jpg",
-  "source": "ebay.it",
-  "platform": "ebay",
-  "seller": "",
-  "seller_url": "",
-  "country": "JP",
-  "price": 154.51,
-  "ship": 0.0,
-  "ship_est": false,
-  "total": 154.51,
-  "old_total": 154.51,
-  "level": "buono",
-  "group": "solo|ebay:800969644190",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 487,
-  "pokemon": "Giratina",
-  "ref": "[EN] Giratina VSTAR · Crown Zenith Galarian Gallery #GG69 · Galarian Gallery",
-  "ref_kind": "cardex",
-  "good": 178.97,
-  "super": 127.83,
-  "trend": 255.67,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T20:35:05+00:00"
- },
- {
-  "id": "ebay:206728681066",
-  "title": "Dragapult [SAR] 221/187 SV8a Terastal Festival Pokemon Japanese",
-  "url": "https://www.ebay.it/itm/206728681066?_skw=%22Dragapult%22+pokemon+%28illustration+rare%2Cart+rare%2Cir%2Csir%2Csar%2Calt+art%2Ctrainer+gallery%2Cgalarian+gallery%29&hash=item3021fd566a:g:YzkAAeSw5-RrCDtx",
-  "image": "https://i.ebayimg.com/images/g/YzkAAeSw5-RrCDtx/s-l225.jpg",
-  "source": "ebay.it",
-  "platform": "ebay",
-  "seller": "",
-  "seller_url": "",
-  "country": "CA",
-  "price": 15.7,
-  "ship": 18.27,
-  "ship_est": false,
-  "total": 33.97,
-  "old_total": 33.12,
-  "level": "super",
-  "group": "solo|ebay:206728681066",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 887,
-  "pokemon": "Dragapult",
-  "ref": "[EN] Dragapult ex · Prismatic Evolutions #165 · SIR / SAR",
-  "ref_kind": "cardex",
-  "good": 58.27,
-  "super": 41.62,
-  "trend": 83.25,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-12-01T19:03:00+00:00"
- },
- {
-  "id": "vinted:10979080949",
-  "title": "Lot 101 cartes Pokémon FR + Pokébox + 1 Ultra Rare (ex/V/AR/FA)",
-  "url": "https://www.vinted.it/items/10979080949-lot-101-cartes-pokemon-fr-pokebox-1-ultra-rare-exvarfa",
-  "image": "https://images1.vinted.net/t/03_0227e_CApG57XmGjDg49vX7ji5jdEE/310x430/7b103559.webp?s=c2001539d9d0f36f231cb548bc0935186b3e8f29",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "",
-  "seller_url": "",
-  "country": "",
-  "price": 11.19,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 14.09,
-  "old_total": 14.09,
-  "level": "valutare",
-  "group": "solo|vinted:10979080949",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "vinted:10979066636",
-  "title": "Lot 50 cartes Pokémon FR + Mini-Tin + 1 Ultra Rare (ex/V/AR/FA)",
-  "url": "https://www.vinted.it/items/10979066636-lot-50-cartes-pokemon-fr-mini-tin-1-ultra-rare-exvarfa",
-  "image": "https://images1.vinted.net/t/05_0258d_uGtebyAXpYtaoHKM932HFzPM/310x430/f4651d0d.webp?s=c5ff2dc05b83d0a0b2fffac1421c64762794ee4e",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "3162255069",
-  "seller_url": "https://www.vinted.it/member/3162255069",
-  "country": "",
-  "price": 5.94,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 8.84,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|3162255069",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10978688449",
-  "title": "Lot 5 cartes Pokémon AR – 30 Ans – Illustration Rare – FR",
-  "url": "https://www.vinted.it/items/10978688449-lot-5-cartes-pokemon-ar-30-ans-illustration-rare-fr",
-  "image": "https://images1.vinted.net/t/03_018c9_5kAfCSxRk4U8MVAjqCheJHnu/310x430/260e4983.webp?s=5a2fe1736c978e4d7e2d326209d324a0c8061070",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "44042530",
-  "seller_url": "https://www.vinted.it/member/44042530",
-  "country": "",
-  "price": 21.7,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 24.6,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|44042530",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10979189838",
-  "title": "Lotto carte Pokemon ITA Vintage Ir GX Tg",
-  "url": "https://www.vinted.it/items/10979189838-lotto-carte-pokemon-ita-vintage-ir-gx-tg",
-  "image": "https://images1.vinted.net/t/04_01710_tVzqzkELprwHapzDvRTm8gCA/310x430/7c2a048c.webp?s=a00c4cea00d9c52060ecbd272b31ed9982be94aa",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "",
-  "seller_url": "",
-  "country": "",
-  "price": 1.75,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 4.65,
-  "old_total": 4.65,
-  "level": "valutare",
-  "group": "solo|vinted:10979189838",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T18:16:59+00:00"
- },
- {
-  "id": "vinted:10979230289",
-  "title": "Lotto 12 carte Pokemon full art rare",
-  "url": "https://www.vinted.it/items/10979230289-lotto-12-carte-pokemon-full-art-rare",
-  "image": "https://images1.vinted.net/t/01_015b6_aFmYAtjXipss7cJAmnwM4d8H/310x430/07090e6c.webp?s=058d2199b72b25d237b51f195636b93a539e56ce",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "",
-  "seller_url": "",
-  "country": "",
-  "price": 16.45,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 19.35,
-  "old_total": 19.35,
-  "level": "buono",
-  "group": "solo|vinted:10979230289",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [
-   "12 carte → 1,61 € a carta"
-  ],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "vinted:10979235002",
-  "title": "Carta Pokemon tcg iron crown SAR",
-  "url": "https://www.vinted.it/items/10979235002-carta-pokemon-tcg-iron-crown-sar",
-  "image": "https://images1.vinted.net/t/01_02687_M5ZS8HnMwxVEaa4x6Fn47dhb/310x430/f7ab3bcb.webp?s=66d48502b035b56a10440203ed1a99b5884bc48a",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "",
-  "seller_url": "",
-  "country": "",
-  "price": 7.0,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 9.9,
-  "old_total": 9.9,
-  "level": "super",
-  "group": "solo|vinted:10979235002",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 1023,
-  "pokemon": "Iron Crown",
-  "ref": "[JP] テツノカシラex · サイバージャッジ #094 · SIR / SAR",
-  "ref_kind": "cardex",
-  "good": 17.3,
-  "super": 12.36,
-  "trend": 24.71,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T16:00:19+00:00"
- },
- {
-  "id": "vinted:10979101130",
-  "title": "Giratina Vstar SAR",
-  "url": "https://www.vinted.it/items/10979101130-giratina-vstar-sar",
-  "image": "https://images1.vinted.net/t/06_0158c_JbTtM89QayTN8bzr2ZWTMqag/310x430/8af2c5f5.webp?s=a64d6e9f3bf55d17a51ee69b2543ef28a2ad4423",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "25204169",
-  "seller_url": "https://www.vinted.it/member/25204169",
-  "country": "",
-  "price": 84.7,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 87.6,
-  "old_total": null,
-  "level": "super",
-  "group": "vinted|25204169",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 487,
-  "pokemon": "Giratina",
-  "ref": "[EN] Giratina VSTAR · Crown Zenith Galarian Gallery #GG69 · Galarian Gallery",
-  "ref_kind": "cardex",
-  "good": 178.97,
-  "super": 127.83,
-  "trend": 255.67,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10979312052",
-  "title": "Lotto AR 30th anniversary pokemon",
-  "url": "https://www.vinted.it/items/10979312052-lotto-ar-30th-anniversary-pokemon",
-  "image": "https://images1.vinted.net/t/06_00648_UAke5GBSrBC8FXHvwj7tJePL/310x430/ed7661f7.webp?s=eaa56bfe15acf0f5ffa1d2b8eb10a8d2c6cf7263",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "55045159",
-  "seller_url": "https://www.vinted.it/member/55045159",
-  "country": "",
-  "price": 5.95,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 8.85,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|55045159",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10979254412",
-  "title": "Lotto AR 30 anniversario",
-  "url": "https://www.vinted.it/items/10979254412-lotto-ar-30-anniversario",
-  "image": "https://images1.vinted.net/t/06_021d7_Ykx2cneUvPNxuK8KKSNT8yEL/310x430/5834288e.webp?s=fa593d5489980ca3787fdc2a583b1e42e20f6d39",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "169601804",
-  "seller_url": "https://www.vinted.it/member/169601804",
-  "country": "",
-  "price": 13.3,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 16.2,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|169601804",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10979117983",
-  "title": "Lotto carte AR + Promo 30th anniversario ita",
-  "url": "https://www.vinted.it/items/10979117983-lotto-carte-ar-promo-30th-anniversario-ita",
-  "image": "https://images1.vinted.net/t/05_003ae_3MfJXejHMPn3ma6Mp9YQ9ZG4/310x430/c43db6fb.webp?s=55c66c789517ad3bcae24488baa4bdb4037e3832",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "82873283",
-  "seller_url": "https://www.vinted.it/member/82873283",
-  "country": "",
-  "price": 19.6,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 22.5,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|82873283",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10979008051",
-  "title": "Lotto carte comuni-EX-AR 30th anniversario ita",
-  "url": "https://www.vinted.it/items/10979008051-lotto-carte-comuni-ex-ar-30th-anniversario-ita",
-  "image": "https://images1.vinted.net/t/04_00451_2FkyrorMgMLme9E9PMLvH2tR/310x430/9ed711dc.webp?s=1d97094b488b7f475347e5c8feb4e7d7ebd1d2f9",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "82873283",
-  "seller_url": "https://www.vinted.it/member/82873283",
-  "country": "",
-  "price": 10.15,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 13.05,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|82873283",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "vinted:10978867787",
-  "title": "Lotto carte pokemon ar",
-  "url": "https://www.vinted.it/items/10978867787-lotto-carte-pokemon-ar",
-  "image": "https://images1.vinted.net/t/02_0040f_JDYvYKsoshnqpQLvqzYby58u/310x430/083b875b.webp?s=c676a2c9b14d42b3bb42d8be86b8e0b155730cd4",
-  "source": "vinted.it",
-  "platform": "vinted",
-  "seller": "282087427",
-  "seller_url": "https://www.vinted.it/member/282087427",
-  "country": "",
-  "price": 21.7,
-  "ship": 2.9,
-  "ship_est": true,
-  "total": 24.6,
-  "old_total": null,
-  "level": "valutare",
-  "group": "vinted|282087427",
-  "type": "lotto",
-  "missing": true,
-  "check": [],
-  "dex": null,
-  "pokemon": null,
-  "ref": null,
-  "ref_kind": null,
-  "good": null,
-  "super": null,
-  "trend": null,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T14:56:36+00:00",
-  "last_seen": "2026-11-26T14:56:36+00:00"
- },
- {
-  "id": "ebay:206728540505",
-  "title": "Blastoise AR Aura Seeker 081/078 M7 Pokemon Karte Japanisch",
-  "url": "https://www.ebay.de/itm/206728540505?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item3021fb3159:g:SdQAAeSwGuhrCCjt",
-  "image": "https://i.ebayimg.com/images/g/SdQAAeSwGuhrCCjt/s-l225.jpg",
-  "source": "ebay.de",
-  "platform": "ebay",
-  "seller": "",
-  "seller_url": "",
-  "country": "JP",
-  "price": 20.36,
-  "ship": 8.75,
-  "ship_est": false,
-  "total": 29.11,
-  "old_total": 29.11,
-  "level": "super",
-  "group": "solo|ebay:206728540505",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 9,
-  "pokemon": "Blastoise",
-  "ref": "[EN] Blastoise ex · 151 #200 · SIR / SAR",
-  "ref_kind": "cardex",
-  "good": 77.19,
-  "super": 55.13,
-  "trend": 110.27,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T13:51:11+00:00",
-  "last_seen": "2026-11-27T06:44:50+00:00"
- },
- {
-  "id": "ebay:128218096186",
-  "title": "Pokemon TCG Tyranitar 079/071 Japanese AR Sv2D NM",
-  "url": "https://www.ebay.de/itm/128218096186?_skw=pokemon+%28japanese%2Ckorean%2Cchinese%29+%28ar%2Csar%2Cchr%2Ccsr%2Cart+rare%29&hash=item1dda64e23a:g:AwoAAeSwIkhrCCe6",
-  "image": "https://i.ebayimg.com/images/g/AwoAAeSwIkhrCCe6/s-l225.jpg",
-  "source": "ebay.de",
-  "platform": "ebay",
-  "seller": "",
-  "seller_url": "",
-  "country": "GB",
-  "price": 11.3,
-  "ship": 10.53,
-  "ship_est": false,
-  "total": 21.83,
-  "old_total": 21.83,
-  "level": "super",
-  "group": "solo|ebay:128218096186",
-  "type": "carta",
-  "missing": true,
-  "check": [],
-  "dex": 248,
-  "pokemon": "Tyranitar",
-  "ref": "[EN] Tyranitar · Paldea Evolved #222 · IR / AR",
-  "ref_kind": "cardex",
-  "good": 44.62,
-  "super": 31.87,
-  "trend": 63.74,
-  "lang_note": "",
-  "missing_names": [],
-  "detail": [],
-  "first_seen": "2026-11-26T13:51:11+00:00",
-  "last_seen": "2026-11-27T12:45:36+00:00"
  }
 ]
